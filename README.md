@@ -2,4 +2,4 @@
 
 A simple command-line calculator in Python.
 
-Run: `python calculator.py`
+Run: `python calculator.py` (includes zero-division ValueError validation).

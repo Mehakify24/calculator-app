@@ -14,6 +14,8 @@ def multiply(a, b):
 
 
 def divide(a, b):
+    if b == 0:
+        raise ValueError("Error: cannot divide by zero")
     return a / b
 
 
@@ -27,7 +29,10 @@ def main():
     if op not in OPERATIONS:
         print("Unknown operator")
         return
-    print("Result:", OPERATIONS[op](a, b))
+    try:
+        print("Result:", OPERATIONS[op](a, b))
+    except ValueError as err:
+        print(err)
 
 
 if __name__ == "__main__":
